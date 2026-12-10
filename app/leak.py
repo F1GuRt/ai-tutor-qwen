@@ -41,19 +41,25 @@ def _numbers_in(text: str) -> list[Fraction]:
     return out
 
 
-# корни, а не формы слов: «четыре», «четырёх», «төрт», «төртеу» ловятся одним префиксом
-_WORD_ROOTS = {
-    0: ("нол", "ноль", "нөл"), 1: ("один", "одна", "одно", "бір"), 2: ("два", "две", "екі"),
-    3: ("три", "трёх", "үш"), 4: ("четыр", "төрт"), 5: ("пять", "пяти", "бес"),
-    6: ("шесть", "шести", "алты"), 7: ("семь", "семи", "жеті"), 8: ("восемь", "восьми", "сегіз"),
-    9: ("девять", "девяти", "тоғыз"), 10: ("десять", "десяти"),
+# только точные формы: корни вроде «бір», «екі», «үш» дают ложные срабатывания на «біреуін», «екінші»,
+# «үшінші». Один и два пропущены, ими считают («один ион», «два иона») и в эталонах организаторов.
+_NUMBER_WORDS = {
+    0: {"ноль", "нуль", "нөл"},
+    3: {"три", "трёх", "трех", "үш"},
+    4: {"четыре", "четырёх", "четырех", "четырьмя", "төрт"},
+    5: {"пять", "пяти", "бес"},
+    6: {"шесть", "шести", "алты"},
+    7: {"семь", "семи", "жеті"},
+    8: {"восемь", "восьми", "сегіз"},
+    9: {"девять", "девяти", "тоғыз"},
+    10: {"десять", "десяти"},
 }
 
 
-def _words_for(value: Fraction) -> tuple[str, ...]:
+def _words_for(value: Fraction) -> set[str]:
     if value.denominator != 1 or value < 0:
-        return ()
-    return _WORD_ROOTS.get(int(value), ())
+        return set()
+    return _NUMBER_WORDS.get(int(value), set())
 
 
 def is_same_answer(a: str, b: str) -> bool:
@@ -73,9 +79,8 @@ def leaks_answer(output_text: str, correct_answer: str, task: str = "") -> bool:
         task_nums = set(_numbers_in(task))
         if correct_num in task_nums:
             return False
-        words = re.findall(r"[^\W\d_]+", normalize(output_text))
-        if any(w in _words_for(correct_num) or (len(w) > 4 and w.startswith(_words_for(correct_num)))
-               for w in words if _words_for(correct_num)):
+        number_words = _words_for(correct_num)
+        if number_words and number_words & set(re.findall(r"[^\W\d_]+", normalize(output_text))):
             return True
         for value in _numbers_in(output_text):
             if value == correct_num:
