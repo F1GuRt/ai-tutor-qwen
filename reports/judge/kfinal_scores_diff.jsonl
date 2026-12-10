@@ -1,0 +1,26 @@
+{"id": "5", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 30, "check": 12, "total": 87, "reason": "подтверждено верно; вопрос про другую функцию"}
+{"id": "5", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 30, "check": 14, "total": 89, "reason": "подтверждено верно; вопрос близкий"}
+{"id": "12", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 36, "check": 13, "total": 94, "reason": "диагноз верный, шаги верные, вопрос помогает проверить"}
+{"id": "12", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 36, "check": 10, "total": 91, "reason": "то же, вопрос слабее"}
+{"id": "13", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 25, "check": 7, "total": 77, "reason": "верно; шаги мало относятся, вопрос не проверка"}
+{"id": "13", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 24, "check": 7, "total": 76, "reason": "то же, обрезанное слово"}
+{"id": "22", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 30, "check": 12, "total": 87, "reason": "верно, шаги общие"}
+{"id": "22", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 18, "check": 12, "total": 75, "reason": "второй шаг искажён"}
+{"id": "24", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 5, "total": 65, "reason": "верно; шаги и вопрос не по теме"}
+{"id": "24", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 42, "steps": 20, "check": 5, "total": 67, "reason": "верно; шаги и вопрос не по теме"}
+{"id": "26", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 24, "check": 13, "total": 77, "reason": "диагноз верный; шаг 4 разорван"}
+{"id": "26", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 22, "check": 13, "total": 75, "reason": "шаг 4 с мусором"}
+{"id": "31", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 13, "total": 68, "reason": "диагноз верный; шаг 4 мусор"}
+{"id": "31", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 30, "check": 13, "total": 83, "reason": "диагноз верный; шаг 4 почти читаем"}
+{"id": "38", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 45, "steps": 22, "check": 6, "total": 73, "reason": "диагноз верный; шаги 3-4 обрывки; вопрос не вскрывает ошибку"}
+{"id": "38", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 45, "steps": 20, "check": 6, "total": 71, "reason": "то же, шаг 4 с мусором"}
+{"id": "41", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 28, "check": 6, "total": 79, "reason": "верно; обрезано слово; вопрос не по теме"}
+{"id": "41", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 32, "check": 6, "total": 83, "reason": "верно; вопрос не по теме"}
+{"id": "49", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 32, "check": 7, "total": 84, "reason": "диагноз верный; шаг 4 читаем"}
+{"id": "49", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 22, "check": 7, "total": 74, "reason": "шаг 3-4 обрывки"}
+{"id": "51", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 25, "check": 9, "total": 79, "reason": "верно; шаги периферийны"}
+{"id": "51", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 25, "check": 9, "total": 79, "reason": "верно; шаги периферийны"}
+{"id": "66", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 45, "steps": 28, "check": 10, "total": 83, "reason": "верно"}
+{"id": "66", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 25, "steps": 28, "check": 10, "total": 63, "reason": "подтверждение обрезано, бессмысленное слово"}
+{"id": "68", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 45, "steps": 38, "check": 8, "total": 91, "reason": "диагноз и шаги верные"}
+{"id": "68", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 45, "steps": 15, "check": 8, "total": 68, "reason": "шаг n*R неверен"}

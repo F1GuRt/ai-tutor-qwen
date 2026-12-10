@@ -15,7 +15,7 @@
 | Что | Где |
 | --- | --- |
 | Репозиторий | https://github.com/F1GuRt/ai-tutor-qwen |
-| Модель | [релиз v1.0](https://github.com/F1GuRt/ai-tutor-qwen/releases/tag/v1.0), файл `model.gguf`, SHA-256 `e450acd2171f1c0afad376f8aa20cf687e692c50db162d933b12135493eea315` |
+| Модель | [релиз v1.0](https://github.com/F1GuRt/ai-tutor-qwen/releases/tag/v1.0), файл `model.gguf`, SHA-256 `cc5863d2efbeef6b4aa64fc6d9a38a42fc0312e35a76fe1a782dd06d646774f4` |
 | Kaggle-ноутбук | https://www.kaggle.com/code/figurt/ai-tutor-pipeline, копия — [kaggle/pipeline/tutor-pipeline.ipynb](kaggle/pipeline/tutor-pipeline.ipynb) |
 | Отчёт бенча | [BENCH_REPORT.md](BENCH_REPORT.md) |
 
@@ -53,7 +53,7 @@
 
 ## Kaggle: воспроизведение модели
 
-Модель собирает ноутбук [ai-tutor-pipeline](https://www.kaggle.com/code/figurt/ai-tutor-pipeline) (GPU T4 ×2, Internet On, ~40 мин, «Save & Run All»; копия — [kaggle/pipeline/tutor-pipeline.ipynb](kaggle/pipeline/tutor-pipeline.ipynb)). Он клонирует этот репозиторий и запускает [kaggle/pipeline/run.py](kaggle/pipeline/run.py): собирает диалоги, дообучает LoRA (r 64, все линейные слои, 3 эпохи), вливает её в веса и собирает GGUF той же версией llama.cpp (b13075), что в образе. `model.gguf` в релизе — это файл `model-q4_k_m-emb4.gguf` из Output ноутбука: Q4_K_M, эмбеддинг тоже в q4_K.
+Модель собирает ноутбук [ai-tutor-pipeline](https://www.kaggle.com/code/figurt/ai-tutor-pipeline) (GPU T4 ×2, Internet On, ~40 мин, «Save & Run All»; копия — [kaggle/pipeline/tutor-pipeline.ipynb](kaggle/pipeline/tutor-pipeline.ipynb)). Он клонирует этот репозиторий и запускает [kaggle/pipeline/run.py](kaggle/pipeline/run.py): собирает диалоги, дообучает LoRA (r 64, все линейные слои, 3 эпохи), вливает её в веса и собирает GGUF той же версией llama.cpp (b13075), что в образе. `model.gguf` в релизе — это файл `model-q4_k_m-emb4.gguf` из Output ноутбука: Q4_K_M, эмбеддинг тоже в q4_K. Релиз — выход версии 1 этого ноутбука на коде коммита 9fec2c6: SHA-256 в логе ноутбука и у файла в релизе один и тот же. Обучение на GPU недетерминировано, поэтому повторный прогон даёт близкую, но не побайтно ту же модель: у этого прогона и у модели v3 из замеров ниже ответы на check.csv совпадают в 87 записях из 100, на остальных 13 судья вслепую ставит 76.5 против 80.2 (около 0.5 процента надёжности на всём check.csv).
 
 Данные учителя лежат в репозитории (`data/teacher/`), поэтому по умолчанию учитель не запускается. С `REGENERATE_TEACHER = True` ноутбук сначала поднимает Qwen3.5-35B-A3B в llama.cpp CUDA и заново пишет задачи на новые темы ([train/teacher.py](train/teacher.py)).
 
