@@ -1,13 +1,13 @@
 {
-  "id": "figurt/tutor-pipeline",
-  "title": "tutor-pipeline",
-  "code_file": "run.py",
+  "id": "figurt/ai-tutor-pipeline",
+  "title": "ai-tutor-pipeline",
+  "code_file": "tutor-pipeline.ipynb",
   "language": "python",
-  "kernel_type": "script",
-  "is_private": true,
+  "kernel_type": "notebook",
+  "is_private": false,
   "enable_gpu": true,
   "enable_internet": true,
-  "dataset_sources": ["figurt/tutor-src"],
+  "dataset_sources": [],
   "competition_sources": [],
   "kernel_sources": []
 }

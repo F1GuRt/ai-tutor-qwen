@@ -166,6 +166,17 @@
 - Граница «косвенной утечки»: можно ли называть промежуточные значения
 - Диск C: свободно 13.8 ГБ — следить за образами Docker
 
+## Сдача: публикация (после OK владельца)
+
+Всё подготовлено локально, ссылки в README уже указывают сюда. Порядок:
+
+1. `gh repo create F1GuRt/ai-tutor-qwen --public`, затем `git push -u origin solution:main` (origin уже указывает на этот адрес, репозиторий организаторов переименован в `upstream`).
+2. `gh release create v1.0 models/model.gguf --repo F1GuRt/ai-tutor-qwen --title "v1.0: модель" --notes-file .hack/release_notes.md`; проверить, что SHA-256 скачанного файла `e450acd2…`.
+3. `kaggle kernels push -p kaggle/pipeline` (новый ноутбук `figurt/ai-tutor-pipeline`, публичный, GPU, Internet On), дождаться статуса complete (~40 мин), проверить в логе SHA собранного gguf.
+4. Чистый клон с GitHub + model.gguf из релиза → `docker build`, `make docker-run`, `make docker-bench`; закоммитить BENCH_REPORT.md и запушить.
+5. Google-форма (отправляет владелец): репозиторий, релиз, ноутбук, BENCH_REPORT.md.
+6. Старый ноутбук `figurt/tutor-teacher-cpu` висит в очереди TPU — отменить только удалением (решает владелец).
+
 ## Проверки
 
 - 09.12 17:53 жюри «идея»: B ~60–66/85 без питча против ~50–55 у A. Главное: переобучение на шаблоны → валидация на отложенных темах; числа в подсказках → косвенная утечка; MTP проверить на b13075 и спросить организаторов. Учли в скоупе.

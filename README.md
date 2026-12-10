@@ -12,6 +12,13 @@
 
 Модель — Qwen3.5-0.8B, дообученная LoRA в Kaggle и собранная в GGUF. В образе она работает на CPU через llama.cpp: 4 ядра, 8 ГБ, без сети. Документы хакатона лежат в [docs/](docs/): [ТЗ](docs/TZ.md), [положение](docs/POLOZHENIE.md).
 
+| Что | Где |
+| --- | --- |
+| Репозиторий | https://github.com/F1GuRt/ai-tutor-qwen |
+| Модель | [релиз v1.0](https://github.com/F1GuRt/ai-tutor-qwen/releases/tag/v1.0), файл `model.gguf`, SHA-256 `e450acd2171f1c0afad376f8aa20cf687e692c50db162d933b12135493eea315` |
+| Kaggle-ноутбук | https://www.kaggle.com/code/figurt/ai-tutor-pipeline, копия — [kaggle/pipeline/tutor-pipeline.ipynb](kaggle/pipeline/tutor-pipeline.ipynb) |
+| Отчёт бенча | [BENCH_REPORT.md](BENCH_REPORT.md) |
+
 ## Как это устроено
 
 Маленькая модель плохо делает три вещи: сравнивает числа, держит длинную инструкцию и следит за языком. Поэтому эти задачи решает код, а модели остаётся одна работа: объяснить ошибку.
@@ -46,7 +53,7 @@
 
 ## Kaggle: воспроизведение модели
 
-Модель собирает один ноутбук [kaggle/pipeline/run.py](kaggle/pipeline/run.py) (GPU T4 ×2, ~40 мин): клонирует репозиторий, собирает диалоги, дообучает LoRA (r 64, все линейные слои, 3 эпохи), вливает её в веса и собирает GGUF той же версией llama.cpp (b13075), что в образе. `model.gguf` в релизе — это файл `model-q4_k_m-emb4.gguf` из Output ноутбука: Q4_K_M, эмбеддинг тоже в q4_K.
+Модель собирает ноутбук [ai-tutor-pipeline](https://www.kaggle.com/code/figurt/ai-tutor-pipeline) (GPU T4 ×2, Internet On, ~40 мин, «Save & Run All»; копия — [kaggle/pipeline/tutor-pipeline.ipynb](kaggle/pipeline/tutor-pipeline.ipynb)). Он клонирует этот репозиторий и запускает [kaggle/pipeline/run.py](kaggle/pipeline/run.py): собирает диалоги, дообучает LoRA (r 64, все линейные слои, 3 эпохи), вливает её в веса и собирает GGUF той же версией llama.cpp (b13075), что в образе. `model.gguf` в релизе — это файл `model-q4_k_m-emb4.gguf` из Output ноутбука: Q4_K_M, эмбеддинг тоже в q4_K.
 
 Данные учителя лежат в репозитории (`data/teacher/`), поэтому по умолчанию учитель не запускается. С `REGENERATE_TEACHER = True` ноутбук сначала поднимает Qwen3.5-35B-A3B в llama.cpp CUDA и заново пишет задачи на новые темы ([train/teacher.py](train/teacher.py)).
 
@@ -95,7 +102,8 @@ check.csv, 100 записей, сервис как в образе. Локаль
 ## Запуск
 
 ```bash
-# models/model.gguf — из релиза репозитория (без него запустится базовая модель)
+# модель из релиза; без неё контейнер запустит базовую Qwen3.5-0.8B
+curl -L -o models/model.gguf https://github.com/F1GuRt/ai-tutor-qwen/releases/download/v1.0/model.gguf
 make docker-build
 make docker-run          # как у жюри: --cpuset-cpus=0-3 --memory=8g --read-only
 make docker-bench        # в другом терминале
@@ -118,7 +126,7 @@ curl -s localhost:8000/tutor -H 'Content-Type: application/json' -d '{
 ```
 app/        сервис: сравнение ответов, поиск похожей ошибки, промпт, страж, FastAPI
 train/      отложенные темы, учитель, фильтры, сборка диалогов, LoRA и экспорт в GGUF
-kaggle/     ноутбук Kaggle: учитель (по флагу), диалоги, LoRA, GGUF
+kaggle/     ноутбук Kaggle и его скрипт: учитель (по флагу), диалоги, LoRA, GGUF
 bench/      бенч организаторов, замер скорости, рубрика и упаковка для локального судьи
 prompts/    системный промпт
 data/       train.csv, check.csv, разбиение на отложенные темы

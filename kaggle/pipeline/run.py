@@ -1,4 +1,5 @@
-"""Kaggle (GPU T4 x2): воспроизводит model.gguf из кода репозитория.
+"""Kaggle (GPU T4 x2): воспроизводит model.gguf из кода репозитория. Запускается из ноутбука
+tutor-pipeline.ipynb рядом (он клонирует репозиторий) или сам: python kaggle/pipeline/run.py.
 
 Задачи train.csv учатся на эталонах организаторов, новые темы — на задачах и ответах учителя
 из data/teacher/teacher_B.jsonl (лежат в репозитории). По умолчанию сразу дообучает: ~40 мин.
@@ -7,16 +8,14 @@
 
 import glob
 import os
-import shutil
 import subprocess
 import sys
 import time
-import zipfile
 
 import requests
 
 SRC = "/kaggle/working/src"
-REPO_URL = ""
+REPO_URL = "https://github.com/F1GuRt/ai-tutor-qwen"
 REGENERATE_TEACHER = False
 TEACHER_ARGS = "--skip-a"  # задание A (ответы на train.csv) в обучении v3 не используется
 LLAMA_TAG = "b13075"
@@ -28,18 +27,10 @@ def sh(cmd):
     subprocess.run(cmd, shell=True, check=True)
 
 
-def unpack_sources():
-    if REPO_URL:
-        sh(f"git clone -q --depth 1 {REPO_URL} {SRC}")
+def fetch_sources():
+    if os.path.isdir(f"{SRC}/train"):
         return
-    base = glob.glob("/kaggle/input/**/tutor-src*", recursive=True)
-    base = base[0] if base else "/kaggle/input/tutor-src"
-    shutil.copytree(base, SRC, dirs_exist_ok=True)
-    for z in glob.glob(f"{SRC}/**/*.zip", recursive=True):
-        with zipfile.ZipFile(z) as f:
-            f.extractall(os.path.dirname(z))
-        os.remove(z)
-    sh(f"find {SRC} -maxdepth 2 | head -40")
+    sh(f"git clone -q --depth 1 {REPO_URL} {SRC}")
 
 
 def start_teacher():
@@ -78,7 +69,7 @@ def start_teacher():
 
 
 if __name__ == "__main__":
-    unpack_sources()
+    fetch_sources()
     if REGENERATE_TEACHER:
         sh("pip install -q huggingface_hub")
         teacher = start_teacher()
