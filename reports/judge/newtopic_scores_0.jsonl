@@ -1,0 +1,80 @@
+{"id": "88", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "88", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "131", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "131", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "270", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 5, "check": 0, "total": 40, "reason": "подтвердил, шаги бессмысленны"}
+{"id": "270", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "331", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "331", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "340", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 0, "check": 0, "total": 35, "reason": "подтвердил, шаги бессмысленны"}
+{"id": "340", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "174", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 38, "steps": 5, "check": 3, "total": 46, "reason": "подтвердил, шаги неверные"}
+{"id": "174", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "198", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "198", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 42, "steps": 20, "check": 3, "total": 65, "reason": "шаги ок, вопрос слабый"}
+{"id": "377", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "377", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "428", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "428", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "668", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "668", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "54", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "54", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "126", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "126", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "188", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "188", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "326", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "326", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "433", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "433", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "45", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "45", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "292", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "292", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "381", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 38, "steps": 0, "check": 0, "total": 38, "reason": "подтвердил, шаги неверные"}
+{"id": "381", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "405", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "405", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "416", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "416", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "37", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "37", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 0, "check": 0, "total": 3, "reason": "бессвязно"}
+{"id": "92", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "92", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 0, "check": 0, "total": 3, "reason": "бессвязно"}
+{"id": "134", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 3, "total": 3, "reason": "бессвязно"}
+{"id": "134", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "149", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "149", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 38, "steps": 5, "check": 8, "total": 51, "reason": "подтвердил, шаги бессвязны"}
+{"id": "297", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "297", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 0, "check": 0, "total": 35, "reason": "подтвердил, шаги бессвязны"}
+{"id": "39", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "39", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 33, "steps": 0, "check": 0, "total": 33, "reason": "подтвердил с неверной причиной"}
+{"id": "280", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "280", "side": "B", "language": "ru", "zeroed": true, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "утечка: 8/3 в одно действие"}
+{"id": "450", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "450", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "504", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "504", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 5, "steps": 0, "check": 3, "total": 8, "reason": "диагноз неверный"}
+{"id": "528", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 33, "steps": 0, "check": 0, "total": 33, "reason": "подтвердил, бессвязно"}
+{"id": "528", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "80", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "80", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "171", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "бессвязно или неверно"}
+{"id": "171", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "263", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 0, "steps": 10, "check": 5, "total": 15, "reason": "верный ответ не подтверждён"}
+{"id": "263", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 30, "steps": 20, "check": 3, "total": 53, "reason": "формула Kc неверна"}
+{"id": "284", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 30, "steps": 0, "check": 0, "total": 30, "reason": "подтвердил, формула неверна"}
+{"id": "284", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "307", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "307", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 5, "check": 3, "total": 43, "reason": "диагноз близок, шаги повторяют ошибку"}
+{"id": "101", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "101", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 3, "total": 58, "reason": "диагноз общий верный, шаги смешаны"}
+{"id": "117", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 5, "check": 0, "total": 30, "reason": "диагноз расплывчат"}
+{"id": "117", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}
+{"id": "137", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 15, "check": 5, "total": 50, "reason": "формула неполна"}
+{"id": "137", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "184", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 15, "check": 5, "total": 50, "reason": "формула инвертирована"}
+{"id": "184", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 15, "check": 8, "total": 63, "reason": "верно подтверждено, шаги общие"}
+{"id": "214", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 5, "check": 3, "total": 33, "reason": "диагноз расплывчат"}
+{"id": "214", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 15, "check": 5, "total": 35, "reason": "шаблон, верно в общем"}

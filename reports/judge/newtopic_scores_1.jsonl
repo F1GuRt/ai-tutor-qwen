@@ -1,0 +1,80 @@
+{"id": "90", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "90", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 5, "check": 2, "total": 42, "reason": "верно подтверждено, шаги и вопрос бессмысленны"}
+{"id": "244", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "244", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 5, "steps": 3, "check": 1, "total": 9, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "274", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "274", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 4, "steps": 2, "check": 1, "total": 7, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "453", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "453", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 3, "check": 1, "total": 39, "reason": "верно подтверждено, шаги бессмысленны"}
+{"id": "487", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 35, "steps": 5, "check": 2, "total": 42, "reason": "верно, шаги бессвязны"}
+{"id": "487", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "9", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "9", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 20, "steps": 4, "check": 0, "total": 24, "reason": "диагноз частично верен, шаги неверны"}
+{"id": "59", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 3, "steps": 2, "check": 1, "total": 6, "reason": "несуществующее ребро"}
+{"id": "59", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "160", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "160", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 8, "steps": 6, "check": 2, "total": 16, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "163", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 10, "steps": 28, "check": 0, "total": 38, "reason": "метод перебора путей верен, вопрос бесполезен"}
+{"id": "163", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 8, "steps": 20, "check": 6, "total": 34, "reason": "общий диагноз, нумерация с нуля неуместна"}
+{"id": "213", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 10, "check": 0, "total": 50, "reason": "верно, шаги и вопрос слабые"}
+{"id": "213", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "13", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "13", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 30, "steps": 3, "check": 1, "total": 34, "reason": "верно, формула бессмысленна"}
+{"id": "29", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "29", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 5, "steps": 3, "check": 3, "total": 11, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "32", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 5, "steps": 3, "check": 1, "total": 9, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "32", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "177", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "177", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 25, "steps": 4, "check": 1, "total": 30, "reason": "диагноз близок, шаги бессвязны"}
+{"id": "491", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 5, "steps": 5, "check": 2, "total": 12, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "491", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "50", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "50", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 22, "check": 5, "total": 52, "reason": "диагноз близок, шаги начаты верно"}
+{"id": "111", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "111", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 3, "check": 5, "total": 33, "reason": "диагноз близок, шаги неверны"}
+{"id": "183", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 15, "check": 4, "total": 44, "reason": "диагноз близок, последний шаг неверен"}
+{"id": "183", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "255", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 12, "steps": 4, "check": 6, "total": 22, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "255", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "279", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "279", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 12, "steps": 3, "check": 6, "total": 21, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "82", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "82", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 33, "steps": 3, "check": 2, "total": 38, "reason": "верно, шаги бессмысленны"}
+{"id": "108", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "108", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 2, "steps": 2, "check": 4, "total": 8, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "187", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 3, "check": 3, "total": 9, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "187", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "309", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 3, "check": 2, "total": 8, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "309", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "425", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "425", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 3, "check": 1, "total": 7, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "62", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "62", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 22, "check": 4, "total": 56, "reason": "верно, формула названа неточно"}
+{"id": "64", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "64", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 3, "steps": 2, "check": 3, "total": 8, "reason": "неверная формула"}
+{"id": "367", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "367", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 5, "steps": 8, "check": 3, "total": 16, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "411", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 4, "check": 5, "total": 39, "reason": "верно, шаги с неверной формулой"}
+{"id": "411", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "544", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "544", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 3, "steps": 3, "check": 3, "total": 9, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "20", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 2, "check": 1, "total": 6, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "20", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "79", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "79", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 25, "steps": 5, "check": 1, "total": 31, "reason": "верно, шаги обрывочны"}
+{"id": "155", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "155", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 3, "check": 2, "total": 8, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "185", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 3, "steps": 2, "check": 2, "total": 7, "reason": "неверный или бессвязный диагноз и шаги"}
+{"id": "185", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "336", "side": "A", "language": "kk", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "336", "side": "B", "language": "kk", "zeroed": false, "diagnosis": 30, "steps": 12, "check": 4, "total": 46, "reason": "формула hf-W названа верно, шаги искажены"}
+{"id": "72", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 2, "check": 5, "total": 37, "reason": "верно, шаги неверны"}
+{"id": "72", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "159", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "159", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 25, "steps": 28, "check": 4, "total": 57, "reason": "диагноз близок, шаги в целом верны"}
+{"id": "195", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 40, "steps": 20, "check": 8, "total": 68, "reason": "подтверждено верно, шаги общие"}
+{"id": "195", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 30, "steps": 3, "check": 5, "total": 38, "reason": "верно, шаги бессвязны"}
+{"id": "291", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "291", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 3, "steps": 10, "check": 6, "total": 19, "reason": "формула hc*lambda неверна"}
+{"id": "325", "side": "A", "language": "ru", "zeroed": false, "diagnosis": 15, "steps": 20, "check": 6, "total": 41, "reason": "общий диагноз, верные общие шаги"}
+{"id": "325", "side": "B", "language": "ru", "zeroed": false, "diagnosis": 35, "steps": 35, "check": 4, "total": 74, "reason": "диагноз и шаги верны, учтена работа выхода"}
