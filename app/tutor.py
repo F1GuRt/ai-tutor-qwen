@@ -59,6 +59,22 @@ FALLBACK = {
 }
 
 
+MAX_TASK_CHARS = 1200
+
+
+def normalize_language(value) -> str:
+    code = str(value or "").strip().lower()
+    return "kk" if code.startswith(("kk", "kz", "kaz", "қаз")) else "ru"
+
+
+def clip_task(task: str) -> str:
+    """Длинное условие съедает бюджет времени на префилл: на 5000 символах ответ шёл почти 25 с."""
+    if len(task) <= MAX_TASK_CHARS:
+        return task
+    head = MAX_TASK_CHARS * 2 // 3
+    return f"{task[:head]} … {task[-(MAX_TASK_CHARS - head):]}"
+
+
 @dataclass
 class TutorAnswer:
     diagnosis: str
@@ -76,7 +92,7 @@ class TutorAnswer:
 def user_message(row: dict) -> str:
     return (
         f"Язык: {row['language']}\nПредмет: {row['subject']}\n"
-        f"Задача: {row['task']}\nВерный ответ: {row['correct_answer']}\n"
+        f"Задача: {clip_task(row['task'])}\nВерный ответ: {row['correct_answer']}\n"
         f"Ответ ученика: {row['student_answer']}"
     )
 
@@ -127,8 +143,8 @@ def parse_answer(raw: str) -> TutorAnswer | None:
         hints = [hints]
     if not isinstance(data.get("diagnosis"), str) or not isinstance(hints, list):
         return None
-    return TutorAnswer(data["diagnosis"].strip(), [str(h).strip() for h in hints if str(h).strip()],
-                       str(data.get("check_question", "")).strip())
+    hints = [str(h).strip() for h in hints if h is not None and str(h).strip()]
+    return TutorAnswer(data["diagnosis"].strip(), hints, str(data.get("check_question") or "").strip())
 
 
 def language_ok(ans: TutorAnswer, language: str) -> bool:
@@ -230,6 +246,12 @@ class LlamaCppBackend:
         self.max_tokens = int(os.getenv("MAX_NEW_TOKENS", "320"))
         self.grammar = os.getenv("JSON_GRAMMAR", "1") == "1"
 
+    def ready(self) -> bool:
+        try:
+            return self.session.get(self.url.rsplit("/v1/", 1)[0] + "/health", timeout=1).ok
+        except self.request_errors:
+            return False
+
     def generate(self, messages: list[dict], retry: bool = False, timeout: float = 25.0) -> str:
         body = {
             "messages": messages,
@@ -263,8 +285,13 @@ class Tutor:
         self.retries = int(os.getenv("LEAK_RETRIES", "1"))
         self.prompt_mode = os.getenv("PROMPT_MODE", "fewshot")
 
+    def backend_ready(self) -> bool:
+        ready = getattr(self.backend, "ready", None)
+        return ready() if ready else True
+
     def answer(self, row: dict) -> tuple[TutorAnswer | None, str]:
         """Возвращает (ответ после стража или None, сырой текст модели)."""
+        row = {**row, "language": normalize_language(row.get("language"))}
         example = self.retriever.lookup(row)[0] if self.retriever else None
         messages = build_messages(row, example, self.prompt_mode)
         started = time.monotonic()
