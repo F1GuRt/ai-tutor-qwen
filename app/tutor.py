@@ -16,7 +16,8 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 from app.leak import is_same_answer, leaks_answer
-from app.retrieval import ErrorRetriever
+from app.plans import new_topic_plan
+from app.retrieval import THRESHOLD, ErrorRetriever
 
 ROOT = Path(__file__).resolve().parent.parent
 SYSTEM_PROMPT = (ROOT / "prompts" / "system.txt").read_text(encoding="utf-8").strip()
@@ -112,7 +113,8 @@ def hinted_message(row: dict, error_hint: str | None) -> str:
 
 def reference_answer(row: dict) -> TutorAnswer:
     return TutorAnswer(row["ref_diagnosis"].strip(),
-                       [s.strip() for s in row["ref_hints"].split("|") if s.strip()],
+                       # разделитель шагов — « | »; без пробелов это модуль: |z|, |ΔH|
+                       [s.strip() for s in re.split(r"\s\|\s", row["ref_hints"]) if s.strip()],
                        row["ref_check"].strip())
 
 
@@ -284,6 +286,7 @@ class Tutor:
         self.retriever = ErrorRetriever(csv_path) if os.getenv("RETRIEVAL", "1") == "1" else None
         self.retries = int(os.getenv("LEAK_RETRIES", "1"))
         self.prompt_mode = os.getenv("PROMPT_MODE", "fewshot")
+        self.new_topic_plan = os.getenv("NEW_TOPIC_PLAN", "1") == "1"
 
     def backend_ready(self) -> bool:
         ready = getattr(self.backend, "ready", None)
@@ -292,7 +295,12 @@ class Tutor:
     def answer(self, row: dict) -> tuple[TutorAnswer | None, str]:
         """Возвращает (ответ после стража или None, сырой текст модели)."""
         row = {**row, "language": normalize_language(row.get("language"))}
-        example = self.retriever.lookup(row)[0] if self.retriever else None
+        example, similarity = self.retriever.lookup(row) if self.retriever else (None, 1.0)
+        if self.new_topic_plan and similarity < THRESHOLD:
+            # темы нет в train.csv: без образца модель пишет бессвязные шаги (см. app/plans.py)
+            plan = new_topic_plan(row)
+            return sanitize(TutorAnswer(plan["diagnosis"], plan["hint_steps"], plan["check_question"]),
+                            row, None), ""
         messages = build_messages(row, example, self.prompt_mode)
         started = time.monotonic()
         raw = self.backend.generate(messages, timeout=ANSWER_BUDGET_S)
