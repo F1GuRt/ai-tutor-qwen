@@ -309,6 +309,7 @@ class Tutor:
             parsed = parse_answer(raw) or parsed
         if parsed is None:
             parsed = TutorAnswer("", [], "")
-        if not language_ok(parsed, row["language"]) and example is not None:
-            parsed = reference_answer(example)
+        if not language_ok(parsed, row["language"]):
+            # ответ не на языке записи — это 0; нейтральные фразы на нужном языке дадут хоть что-то
+            parsed = reference_answer(example) if example is not None else TutorAnswer("", [], "")
         return sanitize(parsed, row, example), raw
