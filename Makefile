@@ -15,8 +15,9 @@ serve:              ## сервис локально на :8000
 docker-build:       ## собрать образ решения (нужен models/model.gguf)
 	docker build -t $(IMAGE) .
 
-docker-run:         ## запустить образ в лимитах ТЗ: 8 ГБ RAM, 4 CPU
-	docker run --rm -p 8000:8000 --cpus=4 --memory=8g --memory-swap=8g $(IMAGE)
+docker-run:         ## запустить образ как жюри: 4 ядра, 8 ГБ, только чтение
+	docker run --rm -p 8000:8000 --cpuset-cpus=0-3 --cpus=4 --memory=8g --memory-swap=8g \
+	  --read-only --tmpfs /tmp:size=512m $(IMAGE)
 
 docker-bench:       ## прогнать бенч против запущенного образа
 	$(PY) -m bench.run_bench --url http://localhost:8000 --csv data/check.csv

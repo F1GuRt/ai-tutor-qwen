@@ -15,8 +15,12 @@ fi
 LLAMA_BIN="${LLAMA_BIN:-/app/llama-server}"
 command -v "${LLAMA_BIN}" >/dev/null 2>&1 || LLAMA_BIN="$(command -v llama-server)"
 
+# один слот: системный промпт у всех запросов общий и берётся из кеша, а не читается заново.
+# ngram-mod угадывает продолжение по уже написанному тексту: ответы те же (декодирование жадное),
+# на check.csv среднее время 7.7 → 6.5 с
+# shellcheck disable=SC2086
 "${LLAMA_BIN}" -m "${MODEL_PATH}" --host 127.0.0.1 --port 8081 \
-  -t "${LLAMA_THREADS}" -c 4096 --log-disable &
+  -t "${LLAMA_THREADS}" -c 4096 -np 1 -fa on --spec-type ngram-mod ${LLAMA_EXTRA_ARGS:-} --log-disable &
 
 # ждём, пока модель загрузится (лимит по ТЗ — 60 секунд)
 for _ in $(seq 1 60); do
