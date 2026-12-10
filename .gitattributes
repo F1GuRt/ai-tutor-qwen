@@ -1,0 +1,8 @@
+# скрипты и данные исполняются в Linux-образе: переводы строк только LF
+* text=auto eol=lf
+*.gguf binary
+*.pdf binary
+*.docx binary
+*.png binary
+data/train.csv -text
+data/check.csv -text
