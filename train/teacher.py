@@ -14,7 +14,6 @@ import concurrent.futures as cf
 import csv
 import json
 import random
-import re
 import subprocess
 import sys
 import time

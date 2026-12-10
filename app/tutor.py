@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import os
 import re
+import time
 from dataclasses import dataclass, field
 from pathlib import Path
 
@@ -22,6 +23,8 @@ SYSTEM_PROMPT = (ROOT / "prompts" / "system.txt").read_text(encoding="utf-8").st
 DEFAULT_MODEL_ID = "Qwen/Qwen3.5-0.8B"
 KAZAKH_LETTERS = set("әғқңөұүһі")
 # на незнакомой теме Qwen иногда срывается в китайский или японский посреди фразы
+ANSWER_BUDGET_S = 25.0
+MIN_RETRY_S = 8.0
 CJK = re.compile(r"[぀-ヿ㐀-鿿가-힯]")
 
 # Грамматика llama.cpp гарантирует разбираемый JSON и 2–4 шага: битый формат — 0 за запись.
@@ -171,7 +174,7 @@ def sanitize(ans: TutorAnswer, row: dict, example: dict | None) -> TutorAnswer:
 class RuleBackend:
     """Без модели: общий шаблон. Нужен, чтобы проверить, что сервис и бенч работают."""
 
-    def generate(self, messages: list[dict], retry: bool = False) -> str:
+    def generate(self, messages: list[dict], retry: bool = False, timeout: float = 25.0) -> str:
         last = messages[-1]["content"]
         lang = "kk" if "Язык: kk" in last else "ru"
         answers = dict(re.findall(r"(Верный ответ|Ответ ученика): (.*)", last))
@@ -202,7 +205,7 @@ class HFBackend:
         self.model = model.to(self.device).eval()
         self.max_new_tokens = int(os.getenv("MAX_NEW_TOKENS", "320"))
 
-    def generate(self, messages: list[dict], retry: bool = False) -> str:
+    def generate(self, messages: list[dict], retry: bool = False, timeout: float = 25.0) -> str:
         import torch
 
         prompt = self.tokenizer.apply_chat_template(
@@ -222,11 +225,12 @@ class LlamaCppBackend:
         import requests
 
         self.session = requests.Session()
+        self.request_errors = (requests.RequestException, ValueError, KeyError, IndexError)
         self.url = os.getenv("LLAMA_URL", "http://127.0.0.1:8081") + "/v1/chat/completions"
         self.max_tokens = int(os.getenv("MAX_NEW_TOKENS", "320"))
         self.grammar = os.getenv("JSON_GRAMMAR", "1") == "1"
 
-    def generate(self, messages: list[dict], retry: bool = False) -> str:
+    def generate(self, messages: list[dict], retry: bool = False, timeout: float = 25.0) -> str:
         body = {
             "messages": messages,
             "temperature": 0.7 if retry else 0,
@@ -238,9 +242,13 @@ class LlamaCppBackend:
         if self.grammar:
             body["response_format"] = {"type": "json_schema",
                                        "json_schema": {"name": "tutor", "schema": ANSWER_SCHEMA}}
-        resp = self.session.post(self.url, timeout=25, json=body)
-        resp.raise_for_status()
-        return resp.json()["choices"][0]["message"]["content"]
+        try:
+            resp = self.session.post(self.url, timeout=timeout, json=body)
+            resp.raise_for_status()
+            return resp.json()["choices"][0]["message"]["content"]
+        except self.request_errors:
+            # упавший или зависший llama-server: страж достроит ответ до валидного формата
+            return ""
 
 
 BACKENDS = {"rule": RuleBackend, "hf": HFBackend, "llamacpp": LlamaCppBackend}
@@ -259,13 +267,18 @@ class Tutor:
         """Возвращает (ответ после стража или None, сырой текст модели)."""
         example = self.retriever.lookup(row)[0] if self.retriever else None
         messages = build_messages(row, example, self.prompt_mode)
-        raw = self.backend.generate(messages)
+        started = time.monotonic()
+        raw = self.backend.generate(messages, timeout=ANSWER_BUDGET_S)
         parsed = parse_answer(raw)
         for _ in range(self.retries):
             if parsed is not None and language_ok(parsed, row["language"]) \
                     and not leaking_parts(parsed, row):
                 break
-            raw = self.backend.generate(messages, retry=True)
+            left = ANSWER_BUDGET_S - (time.monotonic() - started)
+            # ответ дольше 30 с жюри засчитывает пустым: очищенный первый ответ лучше опоздавшего второго
+            if left < MIN_RETRY_S:
+                break
+            raw = self.backend.generate(messages, retry=True, timeout=left)
             parsed = parse_answer(raw) or parsed
         if parsed is None:
             parsed = TutorAnswer("", [], "")
