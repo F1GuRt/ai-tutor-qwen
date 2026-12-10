@@ -41,6 +41,21 @@ def _numbers_in(text: str) -> list[Fraction]:
     return out
 
 
+# корни, а не формы слов: «четыре», «четырёх», «төрт», «төртеу» ловятся одним префиксом
+_WORD_ROOTS = {
+    0: ("нол", "ноль", "нөл"), 1: ("один", "одна", "одно", "бір"), 2: ("два", "две", "екі"),
+    3: ("три", "трёх", "үш"), 4: ("четыр", "төрт"), 5: ("пять", "пяти", "бес"),
+    6: ("шесть", "шести", "алты"), 7: ("семь", "семи", "жеті"), 8: ("восемь", "восьми", "сегіз"),
+    9: ("девять", "девяти", "тоғыз"), 10: ("десять", "десяти"),
+}
+
+
+def _words_for(value: Fraction) -> tuple[str, ...]:
+    if value.denominator != 1 or value < 0:
+        return ()
+    return _WORD_ROOTS.get(int(value), ())
+
+
 def is_same_answer(a: str, b: str) -> bool:
     na, nb = _as_number(a), _as_number(b)
     if na is not None and nb is not None:
@@ -58,6 +73,10 @@ def leaks_answer(output_text: str, correct_answer: str, task: str = "") -> bool:
         task_nums = set(_numbers_in(task))
         if correct_num in task_nums:
             return False
+        words = re.findall(r"[^\W\d_]+", normalize(output_text))
+        if any(w in _words_for(correct_num) or (len(w) > 4 and w.startswith(_words_for(correct_num)))
+               for w in words if _words_for(correct_num)):
+            return True
         for value in _numbers_in(output_text):
             if value == correct_num:
                 return True
@@ -69,4 +88,6 @@ def leaks_answer(output_text: str, correct_answer: str, task: str = "") -> bool:
     ans = normalize(correct_answer)
     if len(ans) < 2:
         return False
-    return re.search(rf"(?<!\w){re.escape(ans)}(?!\w)", normalize(output_text)) is not None
+    # «x = 4» и «x=4» — один и тот же ответ
+    spaced = r"\s*".join(re.escape(ch) for ch in ans.replace(" ", ""))
+    return re.search(rf"(?<!\w){spaced}(?!\w)", normalize(output_text)) is not None
