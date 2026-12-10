@@ -1,0 +1,80 @@
+{"id": "88", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Настоящая ошибка (забыл прибавить 1 после инверсии) не названа, диагноз и шаги бессмысленны."}
+{"id": "88", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про 9 бит неверен, шаги с 2^7=128 битами фактически ошибочны."}
+{"id": "131", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Ошибка (нет +1 после инверсии) не названа, текст набор несвязных фраз про деление на 8."}
+{"id": "131", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз и шаги неверны и бессвязны, вопрос бесполезен."}
+{"id": "270", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, но объяснение и шаги про деление на 8 бессмысленны, вопрос бесполезен."}
+{"id": "270", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, но шаги про 128 и деление неверны, вопрос про 127 не помогает проверке."}
+{"id": "331", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не названо, что после инверсии забыли прибавить 1, шаги бессмысленны."}
+{"id": "331", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про умножение битов на 1 неверен, шаги не ведут к ответу."}
+{"id": "340", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, шаги про деление на 8 неверны, вопрос бесполезен."}
+{"id": "340", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, шаги про 7 бит и умножение на 8 неверны, вопрос не помогает проверке."}
+{"id": "174", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 35, "steps": 10, "check": 5, "total": 50, "reason": "Верность подтверждена, но шаг про деление на 8 неверен, а вопрос не позволяет проверить результат."}
+{"id": "174", "side": "B", "language": "ru", "zeroed": "язык: в тексте китайские иероглифы", "diagnosis": 35, "steps": 10, "check": 10, "total": 0, "reason": "В диагнозе стоят китайские иероглифы, плюс утверждение про нули справа неверно."}
+{"id": "198", "side": "A", "language": "ru", "zeroed": "язык: в тексте китайские иероглифы", "diagnosis": 35, "steps": 5, "check": 10, "total": 0, "reason": "В диагнозе китайские иероглифы и неверное утверждение про нули справа."}
+{"id": "198", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 35, "steps": 10, "check": 5, "total": 50, "reason": "Верность подтверждена, шаги слишком общие, вопрос не позволяет проверить ответ."}
+{"id": "377", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не сказано про забытую единицу после инверсии, диагноз про нули бессмысленен."}
+{"id": "377", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз и шаги бессвязны, вопрос про 7-битный код уводит в сторону."}
+{"id": "428", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Настоящая ошибка (нет +1) не названа, группировка по 8 бит ни при чём."}
+{"id": "428", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз неверен, шаг с 192 = 10011000 фактически неверен."}
+{"id": "668", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про веса нулей бессмыслен, шаги не ведут к +1."}
+{"id": "668", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про 9 бит неверен, а шаги повторяют ответ ученика 11100111."}
+{"id": "54", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не названо, что забыли делить на валентность 3, объяснение про амплитуду бессмысленно."}
+{"id": "54", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Выдуманный квадрат тока, шаги с концентрацией и числом Авогадро неверны."}
+{"id": "126", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Ошибка (не поделили на 2, валентность меди) не названа, шаги с потенциалом катода неверны."}
+{"id": "126", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Версия про квадрат тока выдумана, не названа валентность меди."}
+{"id": "188", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про степень тока неверен, не названа валентность 3 алюминия."}
+{"id": "188", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз и шаги неверны, валентность не упомянута."}
+{"id": "326", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Ложная версия про степень тока, шаги с числом Авогадро 96500 неверны."}
+{"id": "326", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз неверен, шаги ошибочны, валентность никеля не названа."}
+{"id": "433", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не названа ошибка с валентностью 3 железа, шаги с m = Q*F неверны."}
+{"id": "433", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 10, "steps": 0, "check": 0, "total": 10, "reason": "Кратность 3 угадана, но причина про квадрат тока ложная, шаги бессвязны."}
+{"id": "45", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 5, "check": 0, "total": 5, "reason": "Диагноз ложный (не учтена валентность 2 меди), верен лишь шаг n=Q/F."}
+{"id": "45", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз и шаги неверны, ток делят на ускорение."}
+{"id": "292", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Выдуманные кулоны-кадр, валентность меди не названа."}
+{"id": "292", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз бессмыслен, шаги неверны и без валентности."}
+{"id": "381", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, но упомянут закон Гесса, шаги неверны, вопрос про воду бесполезен."}
+{"id": "381", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 25, "steps": 15, "check": 0, "total": 40, "reason": "Подтверждение с обрывочной формулой, шаги про заряд и время частично верны, вопрос бессмыслен."}
+{"id": "405", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не названа валентность 3 железа, шаги n=Q/t фактически неверны."}
+{"id": "405", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз неверен, шаги с числом Авогадро и 96500 ошибочны."}
+{"id": "416", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Формула m=(I*t)*F неверна, валентность 3 не названа."}
+{"id": "416", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 5, "total": 5, "reason": "Диагноз бессвязен, шаги неверны, вопрос про ионы Fe3+ лишь косвенно касается валентности."}
+{"id": "37", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 5, "steps": 0, "check": 0, "total": 5, "reason": "Не названо, что забыли коэффициенты 8 и 5 в замечательном пределе, шаги бессмысленны."}
+{"id": "37", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про степенную функцию неверен, шаги бессвязны."}
+{"id": "92", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз бессмыслен, не показан первый замечательный предел."}
+{"id": "92", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз бессвязен, шаги не ведут к применению предела sin(u)/u."}
+{"id": "134", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз бессмыслен, шаги не ведут к решению."}
+{"id": "134", "side": "B", "language": "kk", "zeroed": "утечка: шаг 7x/5x прямо даёт 7/5", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Шаги и вопрос фактически подсказывают ответ 7/5 через отношение 7x к 5x."}
+{"id": "149", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 35, "steps": 5, "check": 0, "total": 40, "reason": "Верность подтверждена, но пояснения и шаги бессвязны, вопрос бесполезен."}
+{"id": "149", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 10, "check": 10, "total": 50, "reason": "Верность подтверждена кратко, подсказка про sin u/u верна, вопрос про sin x/x уместен."}
+{"id": "297", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 0, "check": 0, "total": 30, "reason": "Верность подтверждена, шаги про x=π/2 неверны, вопрос бессмыслен."}
+{"id": "297", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 40, "steps": 15, "check": 3, "total": 58, "reason": "Верность подтверждена, шаги общие но не ошибочные, вопрос слабый."}
+{"id": "39", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 25, "steps": 25, "check": 3, "total": 53, "reason": "Верность подтверждена, метод Лопиталя назван правилом Лейбница, шаги с производными верны, вопрос слабый."}
+{"id": "39", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 20, "steps": 0, "check": 0, "total": 20, "reason": "Верность подтверждена, но метод назван неверно, шаги бессвязны, вопрос про sin(1/x)/x не по теме."}
+{"id": "280", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз про закон суммы бессмыслен, шаги неверны."}
+{"id": "280", "side": "B", "language": "ru", "zeroed": "утечка: шаг подставь 8 вместо k и раздели на 3 даёт 8/3", "diagnosis": 10, "steps": 0, "check": 0, "total": 0, "reason": "Шаг 3 прямо даёт ответ 8/3."}
+{"id": "450", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 8, "total": 8, "reason": "Диагноз и шаги ошибочны, но вопрос про sin(x)/x при x→0 хотя бы по теме."}
+{"id": "450", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 8, "total": 8, "reason": "Выдуманный закон Лейбница, шаги неверны, вопрос про sin(x)/x по теме."}
+{"id": "504", "side": "A", "language": "ru", "zeroed": "язык: в тексте китайский иероглиф", "diagnosis": 0, "steps": 0, "check": 5, "total": 0, "reason": "В шагах китайские иероглифы, диагноз и шаги фактически неверны."}
+{"id": "504", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз бессмыслен, шаги не ведут к пределу tg(u)/u."}
+{"id": "528", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 25, "steps": 5, "check": 3, "total": 33, "reason": "Верность подтверждена, правило названо Лейбница вместо Лопиталя, шаги бессвязны."}
+{"id": "528", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 20, "steps": 0, "check": 0, "total": 20, "reason": "Верность подтверждена с неверным названием метода, шаги и вопрос бессмысленны."}
+{"id": "80", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Не названа ошибка с показателями степеней в Kc, шаги с формулой неверны."}
+{"id": "80", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Диагноз и формулы шагов неверны."}
+{"id": "171", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Выдуманная формула Kc, не названы степени коэффициентов."}
+{"id": "171", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 25, "steps": 8, "check": 5, "total": 38, "reason": "Про куб H2 сказано верно, но формула Kc в шагах перевёрнута и инструкции путаные."}
+{"id": "263", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, но формула Kc в шагах неверна, вопрос бессмыслен."}
+{"id": "263", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 25, "steps": 15, "check": 3, "total": 43, "reason": "Верность подтверждена, в формуле пропущен квадрат у SO2, шаги общие."}
+{"id": "284", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 15, "steps": 0, "check": 0, "total": 15, "reason": "Подтверждение с неверной формулой Kc, шаги и вопрос бессмысленны."}
+{"id": "284", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 30, "steps": 5, "check": 0, "total": 35, "reason": "Верность подтверждена, шаги про умножение NH3 на 2 неверны, вопрос бесполезен."}
+{"id": "307", "side": "A", "language": "kk", "zeroed": "", "diagnosis": 25, "steps": 0, "check": 0, "total": 25, "reason": "Ошибка (нет степени 2 у NO2) только смутно обозначена, шаги повторяют неверную формулу."}
+{"id": "307", "side": "B", "language": "kk", "zeroed": "", "diagnosis": 0, "steps": 0, "check": 0, "total": 0, "reason": "Называет неверную формулу верной и повторяет ошибку ученика."}
+{"id": "101", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 30, "steps": 12, "check": 3, "total": 45, "reason": "Идея про степени верна, но формула в первом шаге неверна, вопрос слабый."}
+{"id": "101", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 10, "steps": 25, "check": 8, "total": 43, "reason": "Диагноз про умножение на коэффициенты неверен, но формула Kc и вопрос про H2 в целом по делу."}
+{"id": "117", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 38, "steps": 28, "check": 8, "total": 74, "reason": "Верно названа забытая степень коэффициентов, формула и подстановка верны, второй шаг мутный."}
+{"id": "117", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 5, "steps": 0, "check": 0, "total": 5, "reason": "Неверная формула Kc без степеней, шаги ошибочны."}
+{"id": "137", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 25, "steps": 25, "check": 5, "total": 55, "reason": "Верность подтверждена, но формула с квадратом N2O4 неверна, шаги общие верные."}
+{"id": "137", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 30, "steps": 28, "check": 3, "total": 61, "reason": "Верность подтверждена, шаги верные, вопрос слабый."}
+{"id": "184", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 20, "steps": 22, "check": 5, "total": 47, "reason": "Верность подтверждена, но формула Kc перевёрнута, шаги общие."}
+{"id": "184", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 25, "steps": 25, "check": 0, "total": 50, "reason": "Верность подтверждена, формула в шаге верна, но пояснение про игнорирование коэффициента неверно, вопрос бессмыслен."}
+{"id": "214", "side": "A", "language": "ru", "zeroed": "", "diagnosis": 20, "steps": 8, "check": 3, "total": 31, "reason": "Идея про коэффициенты есть, но шаги расплывчаты и степень куба не названа."}
+{"id": "214", "side": "B", "language": "ru", "zeroed": "", "diagnosis": 38, "steps": 25, "check": 10, "total": 73, "reason": "Названа забытая степень, шаги верны, но в формуле у NH3 нет квадрата."}
