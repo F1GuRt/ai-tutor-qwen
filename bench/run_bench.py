@@ -24,6 +24,7 @@ import csv
 import json
 import math
 import statistics
+import sys
 import time
 from pathlib import Path
 
@@ -122,6 +123,8 @@ def print_report(metrics: dict, results: list[dict], examples: int) -> None:
 
 
 def main() -> None:
+    # в консоли Windows и при выводе в файл кодировка cp1251: индексы вроде H₂ роняли печать примеров
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", default="data/check.csv")
     parser.add_argument("--url", help="адрес запущенного сервиса, напр. http://localhost:8000")
